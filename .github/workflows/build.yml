@@ -1,0 +1,42 @@
+name: Build Chill Guy Cube
+
+on:
+  workflow_dispatch:
+  push:
+    branches:
+      - geode-mod-base
+
+jobs:
+  build:
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - name: Android64
+            target: Android64
+          - name: Android32
+            target: Android32
+    name: ${{ matrix.name }}
+    runs-on: ubuntu-latest
+
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Build Geode mod
+        uses: geode-sdk/build-geode-mod@main
+        with:
+          combine: true
+          target: ${{ matrix.target }}
+
+  package:
+    name: Package Android builds
+    runs-on: ubuntu-latest
+    needs: [build]
+    steps:
+      - uses: geode-sdk/build-geode-mod/combine@main
+        id: build
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: Chill-Guy-Cube-Android
+          path: ${{ steps.build.outputs.build-output }}
