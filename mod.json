@@ -1,0 +1,20 @@
+{
+  "geode": "5.11.2",
+  "gd": {
+    "android": "2.2081"
+  },
+  "id": "777gdonline.chillguy",
+  "name": "Chill Guy Cube",
+  "version": "1.0.0",
+  "developer": "777GDONLINE",
+  "description": "Replaces the default Cube 1 sprite with Chill Guy.",
+  "early-load": true,
+  "resources": {
+    "files": [
+      "player_01-hd.plist",
+      "player_01-hd.png",
+      "player_01-uhd.plist",
+      "player_01-uhd.png"
+    ]
+  }
+}
