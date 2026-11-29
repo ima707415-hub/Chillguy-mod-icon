@@ -11,10 +11,10 @@
   "early-load": true,
   "resources": {
     "files": [
-      "player_01-hd.plist",
-      "player_01-hd.png",
-      "player_01-uhd.plist",
-      "player_01-uhd.png"
+      "icons/player_01-hd.png",
+      "icons/player_01-hd.plist",
+      "icons/player_01-uhd.png",
+      "icons/player_01-uhd.plist"
     ]
   }
 }
