@@ -11,11 +11,11 @@
                 <key>spriteOffset</key>
                 <string>{0,0}</string>
                 <key>spriteSize</key>
-                <string>{0,0}</string>
+                <string>{61,60}</string>
                 <key>spriteSourceSize</key>
-                <string>{0,0}</string>
+                <string>{61,60}</string>
                 <key>textureRect</key>
-                <string>{{0,0},{0,0}}</string>
+                <string>{{69,2},{61,60}}</string>
                 <key>textureRotated</key>
                 <true/>
             </dict>
@@ -74,13 +74,13 @@
             <key>premultiplyAlpha</key>
             <false/>
             <key>realTextureFileName</key>
-            <string>icons/player_01-hd.png</string>
+            <string>player_01-hd.png</string>
             <key>size</key>
             <string>{146,68}</string>
             <key>smartupdate</key>
             <string>$TexturePacker:SmartUpdate:0f36f6ced31c84a678c7d2507f4e9272:ad62402d7d4d3f4ddfd1b6f03215c99d:c313bd3d4a68642e30fe296757eaba8f$</string>
             <key>textureFileName</key>
-            <string>icons/player_01-hd.png</string>
+            <string>player_01-hd.png</string>
         </dict>
     </dict>
 </plist>
